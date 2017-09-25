@@ -6,6 +6,8 @@ Para estandarizar el código y evitar un impedance mismatch entre los cambios in
 
 * Se adoptará la convención de nombres estándar de Java para los packages: *todo.en.minuscula.separado.por.puntos.pudiendo.usarse.numeros.v1*
 
+* Todos los mensajes y textos deben ser referencias al archivo strings.xml correspondiente.
+
 * Los cambios *no* pueden ser impactados en `dev` directamente, deben ser desarrollados en una branch bajo la siguiente denominación: `dev_YYYYY`, siendo `YYYYY` un nombre significativo al feature que se está realizando.
 
 ![](https://i.imgur.com/M5R0KEC.jpg)
