@@ -8,6 +8,8 @@ Para estandarizar el código y evitar un impedance mismatch entre los cambios in
 
 * Los cambios *no* pueden ser impactados en `dev` directamente, deben ser desarrollados en una branch bajo la siguiente denominación: `dev_YYYYY`, siendo `YYYYY` un nombre significativo al feature que se está realizando.
 
+![](https://imgur.com/M5R0KEC)
+
 * El ciclo de desarrollo de una feature es:
   * Creación de una `Branch` bajo las reglas prácticas anterioriores y trabajar sobre ella.
   * Creación de un `Pull Request` o **PR** referenciando en su nombre.
